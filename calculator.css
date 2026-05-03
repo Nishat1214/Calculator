@@ -1,0 +1,48 @@
+*
+{
+    margin:0px;
+    padding:0px;
+}
+body
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#calculator
+{
+  margin-top:45px;
+  height:90vh;
+  width:50vh;
+  background-color: black;
+  display:flex;
+  flex-wrap: wrap;
+
+}
+#display
+{
+    height:15vmin;
+    width:100vmin;
+    background-color: tomato;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    color:azure;
+}
+#keys
+{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:10px;
+    padding:25px;
+}
+.btn
+{
+    height:12vmin;
+    width:10vmin;
+    color:antiquewhite;
+    background-color:rgba(182, 83, 83, 0.026);
+}   
+
